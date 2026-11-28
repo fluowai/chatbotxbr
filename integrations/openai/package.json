@@ -4,9 +4,9 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@ai-sdk/openai": "^4.0.96",
+    "@ai-sdk/openai": "^4.0.124",
     "@chatbotx.io/sdk": "workspace:*",
-    "ai": "^7.0.143"
+    "ai": "^7.0.182"
   },
   "devDependencies": {
     "@chatbotx.io/typescript-config": "workspace:*",
